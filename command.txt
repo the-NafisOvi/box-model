@@ -1,0 +1,18 @@
+#one time each project to start git
+git init
+
+#every time to add something
+git add .
+
+#every time you commit
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/the-NafisOvi/my-first-github.git
+git push -u origin main  
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/the-NafisOvi/box-model.git
+
